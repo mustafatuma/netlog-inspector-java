@@ -1,11 +1,14 @@
 # netlog-inspector-java
 
-Lightweight open-source Java CLI tool for parsing network logs, analyzing suspicious IP/port patterns, and generating security audit summaries.
+Lightweight open-source Java CLI tool that scans network and authentication logs and summarizes activity per IPv4 address.
 
-## Features (v0.1)
-- Scans plain-text network and authentication log files line by line
-- Detects IPv4 addresses and counts event frequencies per host
-- Flags failed authentication attempts (`FAILED`, `DENIED`, `401`)
+## Features (v0.2)
+- Finds valid IPv4 addresses anywhere in a line
+- Flags lines containing `failed`, `denied` (any case) or a standalone `401`
+- Counts total and failed events per IP, most failures first
+
+## Requirements
+Java 11 or newer
 
 ## Quick Start
 ```bash
@@ -13,7 +16,15 @@ javac src/LogInspector.java
 java -cp src LogInspector sample.log
 ```
 
+## Limitations
+Source and destination addresses are not distinguished.
+
 ## Roadmap
-- [ ] Support CSV and JSON audit report exports
-- [ ] Add port-scan threshold alerting
-- [ ] Add CIDR subnet filtering
+- [ ] Unit tests
+- [ ] Failed-attempt threshold alerting (`--threshold`)
+- [ ] CSV and JSON report exports
+- [ ] Port-scan detection
+- [ ] CIDR subnet filtering
+
+## License
+See [LICENSE](LICENSE).
