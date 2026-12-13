@@ -1,0 +1,5 @@
+2026-12-13 10:01:02 sshd Failed password for root from 203.0.113.5 port 4012
+2026-12-13 10:01:09 sshd FAILED login from 203.0.113.5
+2026-12-13 10:02:00 firewall DENIED src=198.51.100.7 dst=192.0.2.10:22
+2026-12-13 10:03:15 web 192.0.2.44 GET /index.html 200 14010
+2026-12-13 10:04:00 test 999.999.999.999 connected
