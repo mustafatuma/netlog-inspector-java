@@ -15,7 +15,20 @@ Java 11 or newer
 javac src/LogInspector.java
 java -cp src LogInspector sample.log
 ```
+## Port Rehberi
+Verilen port numaralarının yaygın servis adlarını gösterir.
 
+```bash
+javac src/PortRehberi.java
+java -cp src PortRehberi 22 25 3389 9999
+```
+
+```text
+22 -> SSH
+25 -> SMTP
+3389 -> RDP
+9999 -> Bilinmiyor
+```
 ## Limitations
 Source and destination addresses are not distinguished.
 
